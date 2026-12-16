@@ -12,8 +12,9 @@
              | ”AI Accelerator"
 
 <language> ::= "SystemVerilog" | "C++" | "Python"
+<protocol> ::= "AMBA" | "Ethernet" | "DDR"
 
-<project>  ::= "RISC-V" | "Cache" | "OFDM" | "HLS"
+<project>  ::= "RISC-V" | "Cache" | "OFDM" | "JPEG-Ls"
 
 <workflow> ::= "Think" → "Design" → "Implement" → <verify>
 <verify>   ::= "PASS" | "FAIL" → <debug>
