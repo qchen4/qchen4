@@ -1,6 +1,6 @@
 # Jeremy Chen
 
-**FPGA Engineer** · Digital Design & Verification
+**ASIC Digital Verification Engineer** · IP & SoC 
 
 ```bnf
 <identity> ::= "Qiyue Chen" | "Jeremy" | "qchen4"
