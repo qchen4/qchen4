@@ -5,9 +5,11 @@
 ```bnf
 <identity> ::= "Qiyue Chen" | "Jeremy" | "qchen4"
 
-<focus>    ::= "Computer Architecture"
+<focus>    ::= "RTL Design"
+             | “UVM verification"
              | "Digital Signal Processing"
-             | "Hardware Acceleration"
+             | "Soc Integration"
+             | ”AI Accelerator"
 
 <language> ::= "SystemVerilog" | "C++" | "Python"
 
