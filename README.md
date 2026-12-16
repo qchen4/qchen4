@@ -1,3 +1,4 @@
+```BNF
 <identity> ::= "Qiyue Chen" | "Jeremy" | "qchen4" | "ReiTori"
 
 <focus>    ::= "Computer Architecture"
@@ -11,3 +12,4 @@
 <workflow> ::= "Think" → "Design" → "Implement" → <verify>
 <verify>   ::= "PASS" | "FAIL" → <debug>
 <debug>    ::= "Read Waveforms" → "Fix RTL" → <verify>
+```
